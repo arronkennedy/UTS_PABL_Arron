@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">UTS_PABL_Arron</string>
+    <string-array name="absensi">
+        <item>Keterangan</item>
+        <item>Hadir</item>
+        <item>Sakit</item>
+        <item>Izin</item>
+    </string-array>
+</resources>

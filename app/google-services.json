@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "40887124328",
+    "project_id": "uphmobileapp23si2-d81de",
+    "storage_bucket": "uphmobileapp23si2-d81de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40887124328:android:42f23d61afc21b8b9e56dd",
+        "android_client_info": {
+          "package_name": "com.example.uphmobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9VabXHKTTsVCLjNbeO3cOkmnO53vaq0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:40887124328:android:b30fc2d96ad3394d9e56dd",
+        "android_client_info": {
+          "package_name": "com.example.uts_pabl_arron"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9VabXHKTTsVCLjNbeO3cOkmnO53vaq0E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
